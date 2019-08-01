@@ -6,3 +6,5 @@
   - [Configuration Classes](Configuration-Classes)
   - [Local Debugging](Local-Configuration)
   - [Running in Azure](Configuration-in-Azure)
+- [Service Registration](Startup-Class)
+- [Adding Services](Add-Services)
