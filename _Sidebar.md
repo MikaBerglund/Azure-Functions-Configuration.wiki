@@ -8,3 +8,4 @@
   - [Running in Azure](Configuration-in-Azure)
 - [Service Registration](Startup-Class)
 - [Adding Services](Add-Services)
+- [Create Function Classes](Create-Function-Classes)
